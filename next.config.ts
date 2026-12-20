@@ -21,6 +21,7 @@ const nextConfig: NextConfig = {
       { source: "/tags", destination: "/ko/tags", permanent: false },
       { source: "/tags/:path*", destination: "/ko/tags/:path*", permanent: false },
       { source: "/search", destination: "/ko/search", permanent: false },
+      { source: "/privacy", destination: "/ko/privacy", permanent: false },
     ];
     for (const locale of ["ko", "en"]) {
       for (const [oldSlug, newPath] of Object.entries(LEGACY_SLUG_MAP)) {

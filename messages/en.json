@@ -5,6 +5,10 @@
     "description": "PocketFit · Mirror-View · Find-My-Pet — A solo developer building AI services and writing about it. Practical How-to guides and build logs."
   },
   "nav": {
+    "main": "Main menu",
+    "services": "Posts by service",
+    "careerBlog": "Careers & Tech (KO)",
+    "search": "Search posts",
     "home": "Home",
     "blog": "Blog",
     "tags": "Tags"
@@ -22,6 +26,31 @@
   },
   "footer": {
     "built": "platformholder · English"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "description": "Learn how the platformholder build log handles visits, search terms, advertising cookies and email inquiries, and how to make a privacy request.",
+    "updated": "Last updated",
+    "scope": "This policy covers the build log operated by platformholder at blog.platformholder.site. A separate policy explains how the Careers & Tech blog handles your information.",
+    "careerPolicy": "Careers & Tech privacy policy (Korean)",
+    "accessHeading": "When you read a post",
+    "access": "You can read this blog without an account. Our hosting provider, Vercel, may process your IP address, the requested URL, the time of the request and browser details to deliver pages and investigate errors or unusual traffic. Your browser also sends your IP address and font requests to jsDelivr when it loads fonts.",
+    "providers": "These providers describe how they handle and retain request data in their own notices.",
+    "vercel": "Vercel privacy notice",
+    "cdn": "jsDelivr privacy policy",
+    "settingsHeading": "Search and display settings",
+    "search": "Search runs in your browser and puts your search terms in the page URL. Opening or sharing that URL can leave the terms in browsing history or server logs. Please keep personal information out of the search field.",
+    "theme": "Your browser saves your light or dark theme in local storage for future visits. Clear the site's data in your browser to reset this preference.",
+    "adsHeading": "Google AdSense and advertising cookies",
+    "ads": "When ad code runs, your browser may send Google the page URL and your IP address. Google and its advertising partners may set or read cookies and use web beacons to collect data about ad views and interactions. They may share this information to deliver ads, measure performance and prevent fraud.",
+    "choices": "Depending on your settings and consent, Google and its partners may personalize ads based on visits to this blog and other sites. You can block or delete cookies in your browser and use the controls below to turn off personalized ads. You may still see general ads.",
+    "googleData": "How Google uses information from partner sites",
+    "adCenter": "Manage personalization in Google's My Ad Center",
+    "vendors": "Google's list of certified external ad vendors",
+    "optOut": "Opt out of interest-based ads from participating vendors through WebChoices",
+    "contactHeading": "Contact and privacy requests",
+    "contact": "The blog operator uses your email address and message to respond to your inquiry and handle follow-up requests. Email the address below to ask about retention, request access, correction or deletion of your data, or ask us to stop processing it. Please share only the details needed to handle your request.",
+    "external": "When you follow a Kakao OpenChat link, our access logs may record the link placement and campaign. Other sites have their own privacy policies. Please keep personal information out of public chats."
   },
   "kakaoChat": {
     "name": "Kakao OpenChat",

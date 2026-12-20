@@ -97,10 +97,20 @@ export default async function LocaleLayout({
       <body className="min-h-screen bg-white text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100 antialiased">
         <ThemeProvider>
         <header className="border-b border-neutral-200 dark:border-neutral-800">
-          <nav className="max-w-3xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3 text-sm">
-            <Link href={`/${locale}`} className="font-semibold">
-              {dict.site.name}
-            </Link>
+          <nav aria-label={dict.nav.main} className="max-w-3xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3 text-sm">
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+              <Link href={`/${locale}`} className="font-semibold">
+                {dict.site.name}
+              </Link>
+              <a
+                href="https://wp-blog.platformholder.site/"
+                hrefLang="ko"
+                className="inline-flex items-center gap-1 font-medium text-teal-700 hover:underline dark:text-teal-300"
+              >
+                {dict.nav.careerBlog}
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
             <div className="flex items-center gap-4">
               <Link href={`/${locale}/blog`} className="hover:underline">
                 {dict.nav.blog}
@@ -110,7 +120,7 @@ export default async function LocaleLayout({
               </Link>
               <Link
                 href={`/${locale}/search`}
-                aria-label="Search"
+                aria-label={dict.nav.search}
                 className="text-neutral-500 hover:text-neutral-900 dark:hover:text-neutral-100"
               >
                 🔍
@@ -124,7 +134,7 @@ export default async function LocaleLayout({
               <ThemeToggle />
             </div>
           </nav>
-          <nav className="max-w-3xl mx-auto px-4 pb-3 flex flex-wrap gap-2 text-xs">
+          <nav aria-label={dict.nav.services} className="max-w-3xl mx-auto px-4 pb-3 flex flex-wrap gap-2 text-xs">
             {VISIBLE_SERVICES.map((slug) => {
               const svc = SERVICES[slug];
               return (
@@ -178,6 +188,12 @@ export default async function LocaleLayout({
               <p className="font-medium text-neutral-700 dark:text-neutral-300 mb-2">
                 {dict.footer.built}
               </p>
+              <Link
+                href={`/${locale}/privacy`}
+                className="inline-block mb-2 font-semibold text-neutral-800 underline underline-offset-4 dark:text-neutral-100"
+              >
+                {dict.privacy.title}
+              </Link>
               <p className="text-xs leading-relaxed">
                 {locale === "ko"
                   ? "컨택하고 싶으시면 아래로 연락주세요."

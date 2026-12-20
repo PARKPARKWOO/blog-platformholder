@@ -41,6 +41,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       alternates: { languages: localeAlternates("/blog") },
     });
     entries.push({
+      url: `${BASE}/${locale}/privacy`,
+      changeFrequency: "yearly",
+      priority: 0.3,
+      alternates: { languages: localeAlternates("/privacy") },
+    });
+    entries.push({
       url: `${BASE}/${locale}/tags`,
       lastModified: siteLastMod,
       changeFrequency: "weekly",
